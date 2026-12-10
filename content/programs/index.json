@@ -1,0 +1,52 @@
+[
+  {
+    "id": "teknik-elektro",
+    "title": "Teknik Elektro",
+    "degree": "",
+    "icon": "cpu",
+    "image": "",
+    "summary": "Penyelenggaraan pendidikan Teknik Elektro oleh Yayasan Pendidikan Gunadarma adalah bentuk pengabdian kepada masyarakat untuk menyediakan tenaga profesional pada bidang tersebut.",
+    "url": "https://fti.gunadarma.ac.id/elektro",
+    "order": 1
+  },
+  {
+    "id": "teknik-industri",
+    "title": "Teknik Industri",
+    "degree": "",
+    "icon": "factory",
+    "image": "",
+    "summary": "Teknik Industri adalah bidang ilmu yang mencakup kegiatan desain, peningkatan kinerja dan instalasi suatu sistem terintegrasi (integral) yang terdiri dari manusia, bahan, informasi, peralatan dan energy.",
+    "url": "https://fti.gunadarma.ac.id/industri",
+    "order": 2
+  },
+  {
+    "id": "informatika",
+    "title": "Informatika",
+    "degree": "",
+    "icon": "code",
+    "image": "",
+    "summary": "Prodi Informatika dengan reputasi internasional dan jaringan global yang berfokus pada Rekayasa Perangkat Lunak, Multimedia, dan Jaringan Komputer untuk mengikuti perkembangan zaman.",
+    "url": "https://fti.gunadarma.ac.id/informatika",
+    "order": 3
+  },
+  {
+    "id": "teknik-mesin",
+    "title": "Teknik Mesin",
+    "degree": "",
+    "icon": "cog",
+    "image": "",
+    "summary": "Teknik Mesin Universitas Gunadarma yang berdiri pada tahun 1996 memiliki peminatan Teknik Mesin Umum, yang memuat seluruh peminatan yang biasa ada pada Jurusan Teknik Mesin, yaitu peminatan: Material Teknik dan Manufaktur, konversi energi serta Mesin Konstruksi.",
+    "url": "https://fti.gunadarma.ac.id/mesin",
+    "order": 4
+  },
+  {
+    "id": "agroteknologi",
+    "title": "Agroteknologi",
+    "degree": "",
+    "icon": "leaf",
+    "image": "",
+    "summary": "Jurusan Agroteknologi membekali mahasiswa dengan pengetahuan dan keterampilan yang diperlukan untuk mengembangkan teknologi pertanian yang berkelanjutan, meningkatkan produktivitas tanaman, dan memajukan sektor pertanian.",
+    "url": "https://fti.gunadarma.ac.id/agrotek",
+    "order": 5
+  }
+]
