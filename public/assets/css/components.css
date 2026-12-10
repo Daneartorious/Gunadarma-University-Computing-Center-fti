@@ -341,7 +341,7 @@
 }
 
 .hero__content {
-  max-width: 760px;
+  max-width: 820px;
   min-width: 0;
 }
 
@@ -373,9 +373,9 @@
 }
 
 .hero__title {
-  font-size: clamp(2.25rem, 5.2vw, 3.85rem);
+  font-size: clamp(2.1rem, 4.3vw, 3.35rem);
   font-weight: 800;
-  line-height: 1.1;
+  line-height: 1.12;
   letter-spacing: -0.02em;
   color: var(--color-white);
   margin-bottom: 16px;
@@ -387,7 +387,7 @@
 
 .hero__highlight {
   background: transparent;
-  color: var(--color-highlight);
+  color: var(--color-highlight-soft);
 }
 
 .hero__tagline {
@@ -444,8 +444,8 @@
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: 10px;
-  padding: 32px 0;
+  gap: 8px;
+  padding: 28px 0;
 }
 
 @media (max-width: 767px) {
@@ -456,7 +456,7 @@
 
 @media (min-width: 768px) {
   .stats-strip__item {
-    padding: 40px var(--space-3);
+    padding: 36px var(--space-3);
   }
 
   .stats-strip__item + .stats-strip__item {
@@ -544,9 +544,10 @@
 }
 
 .vmt-card--light {
-  background-color: var(--color-surface);
+  background-color: #f6f9fd;
   color: var(--color-ink);
   border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-accent);
 }
 
 .vmt-card__head {
@@ -564,11 +565,11 @@
 }
 
 .vmt-card--dark .vmt-card__num {
-  color: rgba(255, 255, 255, 0.55);
+  color: var(--color-highlight-soft);
 }
 
 .vmt-card--light .vmt-card__num {
-  color: var(--color-muted);
+  color: var(--color-accent);
 }
 
 .vmt-card__title {
@@ -640,7 +641,7 @@
 }
 
 .vmt-card--light .vmt-card__fade {
-  background: linear-gradient(to bottom, rgba(248, 250, 252, 0) 0%, var(--color-surface) 95%);
+  background: linear-gradient(to bottom, rgba(246, 249, 253, 0) 0%, #f6f9fd 95%);
 }
 
 .vmt-card__toggle {
@@ -702,6 +703,7 @@
   max-width: 440px;
   background: var(--color-white);
   border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
   border-radius: var(--radius);
   padding: var(--space-4) var(--space-3);
   text-align: center;
@@ -764,7 +766,8 @@
   border-radius: 50%;
   overflow: hidden;
   background: var(--color-surface-2);
-  border: 1px solid var(--color-border);
+  border: 3px solid var(--color-white);
+  box-shadow: 0 0 0 1px var(--color-border), 0 6px 16px rgba(20, 33, 61, 0.08);
   color: var(--color-primary);
   display: flex;
   align-items: center;
@@ -779,7 +782,8 @@
   width: 128px;
   height: 128px;
   background: var(--color-primary);
-  border-color: var(--color-primary);
+  border: 3px solid var(--color-white);
+  box-shadow: 0 0 0 2px rgba(234, 179, 8, 0.55), 0 8px 20px rgba(20, 33, 61, 0.12);
   color: var(--color-white);
   font-size: 1.75rem;
 }
@@ -824,6 +828,7 @@
   width: 100%;
   background: var(--color-white);
   border: 1px solid var(--color-border);
+  border-top: 3px solid transparent;
   border-radius: var(--radius);
   overflow: hidden;
   display: flex;
@@ -854,6 +859,7 @@
 
 .program-card:hover {
   border-color: var(--color-accent);
+  border-top-color: var(--color-accent);
   box-shadow: var(--shadow-md);
 }
 
@@ -874,14 +880,14 @@
   align-items: center;
   justify-content: space-between;
   padding: 18px var(--space-3) 14px;
-  background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-accent-tint);
+  border-bottom: 1px solid rgba(37, 99, 169, 0.12);
 }
 
 .program-card__num {
   font-size: 0.85rem;
   font-weight: 800;
-  color: var(--color-muted);
+  color: var(--color-accent);
   font-variant-numeric: tabular-nums;
   letter-spacing: 0.04em;
 }
@@ -891,8 +897,8 @@
   height: 40px;
   border-radius: 10px;
   background: var(--color-white);
-  border: 1px solid var(--color-border);
-  color: var(--color-primary);
+  border: 1px solid var(--color-accent-border);
+  color: var(--color-accent);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -900,8 +906,8 @@
 }
 
 .program-card:hover .program-card__icon {
-  background: var(--color-primary);
-  border-color: var(--color-primary);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
   color: var(--color-white);
 }
 
