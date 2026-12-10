@@ -16,7 +16,8 @@ $heroPrimaryLabel = $ctaPrimaryLabel !== '' ? $ctaPrimaryLabel : (string) $confi
 $heroPrimaryUrl = $ctaPrimaryUrl !== '' ? $ctaPrimaryUrl : (string) $config->get('hero.primary_url', '');
 $heroSecondaryLabel = (string) $config->get('hero.secondary_label', '');
 $heroSecondaryUrl = (string) $config->get('hero.secondary_url', '');
-$heroImage = (string) $config->get('hero.image', '/assets/img/Hero-Section2.webp');
+$heroImage = (string) $config->get('hero.image', '/assets/img/hero-campus.svg');
+$highlightPhrase = trim((string) $config->get('hero.highlight_phrase', ''));
 ?>
 <section id="home" class="hero">
   <?php if ($heroImage !== ''): ?>
@@ -45,8 +46,7 @@ $heroImage = (string) $config->get('hero.image', '/assets/img/Hero-Section2.webp
 
       <h1 class="hero__title">
         <?php
-        $highlightPhrase = 'Teknologi Industri';
-        $highlightPos = stripos($siteName, $highlightPhrase);
+        $highlightPos = $highlightPhrase !== '' ? stripos($siteName, $highlightPhrase) : false;
         if ($highlightPos !== false):
           $before = substr($siteName, 0, $highlightPos);
           $match = substr($siteName, $highlightPos, strlen($highlightPhrase));

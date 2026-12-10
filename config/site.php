@@ -22,8 +22,8 @@ return [
         'secondary'    => '#253b65',
         'accent'       => '#2563a9',
         'highlight'    => '#facc15',
-        'surface'      => '#f8fafc',
-        'surface_2'    => '#eef2f7',
+        'surface'      => '#f3f6fb',
+        'surface_2'    => '#e9eff8',
         'text'         => '#14213d',
         'text_muted'   => '#64748b',
         'border'       => '#e2e8f0',
@@ -44,13 +44,14 @@ return [
         'visit_url'     => '',
     ],
     'hero' => [
-        'badge'           => 'Universitas Gunadarma',
-        'stars'           => 0, // Isi 5 bila ingin menampilkan 5 bintang emas akreditasi
-        'primary_label'   => 'Lihat Program Studi',
-        'primary_url'     => '/#program',
-        'secondary_label' => 'Pelajari Lebih Lanjut',
-        'secondary_url'   => '/#about',
-        'image'           => '/assets/img/Hero-Section2.webp',
+        'badge'            => 'Universitas Gunadarma',
+        'stars'            => 0, // Isi 5 bila ingin menampilkan 5 bintang emas akreditasi
+        'highlight_phrase' => 'Teknologi Industri',
+        'primary_label'    => 'Lihat Program Studi',
+        'primary_url'      => '/#program',
+        'secondary_label'  => 'Pelajari Lebih Lanjut',
+        'secondary_url'    => '/#about',
+        'image'            => '/assets/img/Hero-Section2.webp',
     ],
     'cta_banner' => [
         'eyebrow'         => 'Program Akademik',
@@ -88,7 +89,7 @@ return [
     'stats' => [
         ['value' => 'Unggul', 'label' => 'Akreditasi',    'sublabel' => ''],
         ['value' => '1996',   'label' => 'Tahun Berdiri', 'sublabel' => ''],
-        ['value' => '5',      'label' => 'Program Studi', 'sublabel' => 'Rekayasa & Teknologi'],
+        ['value' => '5',      'label' => 'Program Studi', 'sublabel' => ''],
     ],
     'labels' => [
         'about_eyebrow'        => 'Arah dan Tujuan',
