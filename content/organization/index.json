@@ -3,14 +3,14 @@
     "id": "dekan",
     "tier": 1,
     "role": "Dekan",
-    "name": "Prof. Dr. Ing. Adang Suhendra, S.Si,S.Kom,M.Sc.",
+    "name": "Prof. Dr. Ing. Adang Suhendra, S.Si., S.Kom., M.Sc.",
     "photo": "/assets/img/Dekan-FTI.webp"
   },
   {
     "id": "wadek-1",
     "tier": 2,
     "role": "Wakil Dekan I",
-    "name": "Prof. Dr. Ir. Ridwan,S.T., M.T., IPM, ASEAN Eng",
+    "name": "Prof. Dr. Ir. Ridwan, S.T., M.T., IPM, ASEAN Eng",
     "photo": "/assets/img/WakilDekan-FTI.webp"
   },
   {
@@ -24,7 +24,7 @@
     "id": "wadek-3",
     "tier": 2,
     "role": "Wakil Dekan III",
-    "name": "Dr. Mufid Nilmada, S.Si,MMSI",
+    "name": "Dr. Mufid Nilmada, S.Si., MMSI",
     "photo": "/assets/img/WakilDekan-FTI3.webp"
   }
 ]
