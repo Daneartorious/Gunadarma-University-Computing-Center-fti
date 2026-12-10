@@ -15,7 +15,7 @@ $hasCta = $ctaLabel !== '' && $ctaUrl !== '';
 ?>
 <header class="site-header" data-site-header>
   <div class="container navbar">
-    <a class="brand" href="<?= e(url('/')) ?>">
+    <div class="brand">
       <?php if ($logo !== ''): ?>
         <span class="brand__emblem">
           <img class="brand__logo" src="<?= e(asset($logo)) ?>" alt="Logo <?= e($siteName) ?>" width="38" height="38">
@@ -27,7 +27,7 @@ $hasCta = $ctaLabel !== '' && $ctaUrl !== '';
           <span class="brand__university"><?= e($university) ?></span>
         <?php endif; ?>
       </span>
-    </a>
+    </div>
 
     <?php if (count($navItems) > 0): ?>
       <nav class="navbar__nav" aria-label="Navigasi Utama">

@@ -36,10 +36,7 @@
   gap: 12px;
   color: var(--color-white);
   min-width: 0;
-}
-
-.brand:hover {
-  color: var(--color-white);
+  cursor: default;
 }
 
 .brand__emblem {
@@ -547,7 +544,6 @@
   background-color: #f6f9fd;
   color: var(--color-ink);
   border: 1px solid var(--color-border);
-  border-top: 3px solid var(--color-accent);
 }
 
 .vmt-card__head {
@@ -703,7 +699,7 @@
   max-width: 440px;
   background: var(--color-white);
   border: 1px solid var(--color-border);
-  border-top: 3px solid var(--color-primary);
+  border-top: 3px solid transparent;
   border-radius: var(--radius);
   padding: var(--space-4) var(--space-3);
   text-align: center;
@@ -717,6 +713,7 @@
 
 .org-spotlight:hover {
   border-color: var(--color-accent);
+  border-top-color: var(--color-accent);
   box-shadow: var(--shadow-md);
 }
 
