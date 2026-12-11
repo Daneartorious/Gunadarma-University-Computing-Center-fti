@@ -197,4 +197,50 @@
       }
     });
   });
+
+  // Scroll reveal for section headers, content blocks, and cards
+  const revealTargets = document.querySelectorAll(
+    '.section-header, .section__head, .section-title, .about-split > *, .vmt-card, .program-card, .step-card, .org-spotlight, .org-card, .facility-card, .news-card, .staff-card, .contact-card, .section__actions, .cta-banner, .info-banner, .filter-bar, .news-featured, .footer-grid > *'
+  );
+
+  if (revealTargets.length > 0) {
+    revealTargets.forEach((el) => {
+      el.classList.add('reveal');
+      const parent = el.parentElement;
+      if (parent && !el.classList.contains('section__head')) {
+        const siblings = Array.from(parent.children).filter((child) =>
+          child.matches('.about-split > *, .vmt-card, .program-card, .step-card, .org-card, .facility-card, .news-card, .staff-card, .contact-card, .footer-grid > *')
+        );
+        const idx = siblings.indexOf(el);
+        if (idx > 0) {
+          el.style.transitionDelay = `${(idx % 6) * 70}ms`;
+        }
+      }
+    });
+
+    if ('IntersectionObserver' in window) {
+      const revealObserver = new IntersectionObserver(
+        (entries, obs) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-revealed');
+              obs.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+      );
+
+      revealTargets.forEach((el) => revealObserver.observe(el));
+
+      document.querySelectorAll('.org-lead-wrap, .org-grid').forEach((el) => {
+        revealObserver.observe(el);
+      });
+    } else {
+      revealTargets.forEach((el) => el.classList.add('is-revealed'));
+      document.querySelectorAll('.org-lead-wrap, .org-grid').forEach((el) => {
+        el.classList.add('is-revealed');
+      });
+    }
+  }
 })();

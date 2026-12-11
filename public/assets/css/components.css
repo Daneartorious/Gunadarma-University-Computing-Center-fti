@@ -734,6 +734,19 @@
   gap: var(--space-3);
 }
 
+@media (max-width: 767px) {
+  .org-card:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    bottom: calc(-1 * var(--space-3));
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: var(--space-3);
+    background: var(--color-highlight-soft);
+  }
+}
+
 @media (min-width: 768px) {
   .org-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1613,6 +1626,75 @@
 .social-btn:hover {
   background: var(--color-highlight);
   color: var(--color-primary);
+}
+
+/* ========================
+   Scroll Reveal Animations
+   ======================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Org chart hierarchy line reveal */
+.org-lead-wrap::after {
+  transform: translateX(-50%) scaleY(0);
+  transform-origin: top;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+}
+
+.org-lead-wrap.is-revealed::after {
+  transform: translateX(-50%) scaleY(1);
+}
+
+@media (min-width: 768px) {
+  .org-grid::before {
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1) 0.4s;
+  }
+
+  .org-grid.is-revealed::before {
+    transform: scaleX(1);
+  }
+
+  .org-card::before {
+    transform: translateX(-50%) scaleY(0);
+    transform-origin: top;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) 0.75s;
+  }
+
+  .org-grid.is-revealed .org-card::before {
+    transform: translateX(-50%) scaleY(1);
+  }
+}
+
+@media (max-width: 767px) {
+  .org-card:not(:last-child)::after {
+    transform: translateX(-50%) scaleY(0);
+    transform-origin: top;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1) 0.25s;
+  }
+
+  .org-card.is-revealed:not(:last-child)::after {
+    transform: translateX(-50%) scaleY(1);
+  }
 }
 
 .social-btn svg {
