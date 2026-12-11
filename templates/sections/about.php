@@ -32,7 +32,6 @@ $gridModifier = $colCount >= 3 ? ' vmt-grid--3' : ($colCount === 2 ? ' vmt-grid-
       <?php if ($vision !== ''): ?>
         <article class="vmt-card vmt-card--dark" data-expandable-card>
           <div class="vmt-card__head">
-            <span class="vmt-card__num">01</span>
             <h3 class="vmt-card__title">Visi</h3>
           </div>
           <div class="vmt-card__body" data-expandable-body>
@@ -49,7 +48,6 @@ $gridModifier = $colCount >= 3 ? ' vmt-grid--3' : ($colCount === 2 ? ' vmt-grid-
       <?php if (count($missions) > 0): ?>
         <article class="vmt-card vmt-card--light" data-expandable-card>
           <div class="vmt-card__head">
-            <span class="vmt-card__num">02</span>
             <h3 class="vmt-card__title">Misi</h3>
           </div>
           <div class="vmt-card__body" data-expandable-body>
@@ -70,7 +68,6 @@ $gridModifier = $colCount >= 3 ? ' vmt-grid--3' : ($colCount === 2 ? ' vmt-grid-
       <?php if (count($goals) > 0): ?>
         <article class="vmt-card vmt-card--light" data-expandable-card>
           <div class="vmt-card__head">
-            <span class="vmt-card__num">03</span>
             <h3 class="vmt-card__title">Tujuan</h3>
           </div>
           <div class="vmt-card__body" data-expandable-body>

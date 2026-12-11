@@ -45,7 +45,6 @@ $modifier = $count === 1 ? ' programs-flex--single' : ($count === 2 ? ' programs
             </div>
           <?php else: ?>
             <div class="program-card__strip">
-              <span class="program-card__num"><?= e($indexNum) ?></span>
               <span class="program-card__icon" aria-hidden="true">
                 <?= svg_icon($icon) ?>
               </span>
