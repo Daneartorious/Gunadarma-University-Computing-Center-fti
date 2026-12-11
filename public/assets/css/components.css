@@ -40,23 +40,18 @@
 }
 
 .brand__emblem {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  background: var(--color-white);
+  width: 46px;
+  height: 46px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 3px;
   flex-shrink: 0;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
 }
 
 .brand__logo {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  border-radius: 50%;
 }
 
 .brand__text {
@@ -689,9 +684,21 @@
    S4. Organization (Editorial)
    ======================== */
 .org-lead-wrap {
+  position: relative;
   display: flex;
   justify-content: center;
-  margin-bottom: var(--space-4);
+  margin-bottom: 24px;
+}
+
+.org-lead-wrap::after {
+  content: '';
+  position: absolute;
+  bottom: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 24px;
+  background: var(--color-highlight-soft);
 }
 
 .org-spotlight {
@@ -722,6 +729,7 @@
 }
 
 .org-grid {
+  position: relative;
   display: grid;
   gap: var(--space-3);
 }
@@ -729,6 +737,28 @@
 @media (min-width: 768px) {
   .org-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding-top: 24px;
+  }
+
+  .org-grid::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: calc((100% - var(--space-3)) / 4);
+    right: calc((100% - var(--space-3)) / 4);
+    height: 2px;
+    background: var(--color-highlight-soft);
+  }
+
+  .org-card::before {
+    content: '';
+    position: absolute;
+    top: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 24px;
+    background: var(--color-highlight-soft);
   }
 }
 
@@ -736,9 +766,15 @@
   .org-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  .org-grid::before {
+    left: calc((100% - 2 * var(--space-3)) / 6);
+    right: calc((100% - 2 * var(--space-3)) / 6);
+  }
 }
 
 .org-card {
+  position: relative;
   min-width: 0;
   background: var(--color-white);
   border: 1px solid var(--color-border);
